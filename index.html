@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>惑星運動</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+<h1>惑星運動</h1>
+<p>微分方程式による軌道解析</p>
+</header>
+
+<section>
+<h2>テーマ紹介</h2>
+<p>ニュートンの万有引力と微分方程式を用いて、惑星の運動を解析します。</p>
+</section>
+
+<section>
+<h2>研究の流れ</h2>
+<ol>
+<li>運動方程式を立てる</li>
+<li>微分方程式を導く</li>
+<li>保存則を利用する</li>
+<li>軌道を解析する</li>
+</ol>
+</section>
+
+<section>
+<h2>運動方程式</h2>
+<p>F = -GMm/r³ × r</p>
+<p>d²r/dt² = -GM/r³ × r</p>
+</section>
+
+<section>
+<h2>保存則</h2>
+<ul>
+<li>エネルギー保存</li>
+<li>角運動量保存</li>
+</ul>
+</section>
+
+<section>
+<h2>離心率と軌道</h2>
+<table>
+<tr><th>e</th><th>軌道</th></tr>
+<tr><td>0</td><td>円</td></tr>
+<tr><td>0&lt;e&lt;1</td><td>楕円</td></tr>
+<tr><td>1</td><td>放物線</td></tr>
+<tr><td>&gt;1</td><td>双曲線</td></tr>
+</table>
+</section>
+
+<section>
+<h2>簡易シミュレーション</h2>
+<canvas id="orbit" width="500" height="500"></canvas>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+
+body{margin:0;font-family:Yu Gothic,sans-serif;background:#08142c;color:#fff}
+.hero{text-align:center;padding:60px 20px;background:linear-gradient(#001,#114)}
+section{max-width:900px;margin:25px auto;background:#132544;padding:20px;border-radius:12px}
+h2{color:#7ec8ff}
+table{width:100%;border-collapse:collapse}
+th,td{border:1px solid #888;padding:8px;text-align:center}
+canvas{display:block;margin:auto;background:#000;border-radius:50%}
